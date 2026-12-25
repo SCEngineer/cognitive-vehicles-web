@@ -18,8 +18,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261225">
-  <script src="script.js?v=20261225" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261225b">
+  <script src="script.js?v=20261225b" defer></script>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -67,11 +67,18 @@
     <div class="split demo">
       <figure class="replay">
         <div class="player">
-          <video id="mission-replay" controls playsinline muted preload="none" width="1200" height="1080" poster="theatr-replay.webp" aria-label="SIMPLR-AUV simulated track during the first investigation" aria-describedby="replay-description">
-            <source src="theatr-replay.mp4" type="video/mp4">
-            <a href="theatr-replay.mp4">Open the simulation replay (MP4)</a>
+          <video id="mission-replay" controls playsinline muted preload="metadata" width="800" height="720" poster="theatr-replay.webp" aria-label="SIMPLR-AUV simulated track during the first investigation" aria-describedby="replay-description">
+            <source src="theatr-replay.mp4?v=2" type="video/mp4">
+            <source src="theatr-replay.webm" type="video/webm">
+            Use the video links below to watch the replay.
           </video>
           <button class="start-replay" hidden type="button" aria-controls="mission-replay" aria-label="Play the 17-second simulated mission replay"><span><i class="play" aria-hidden="true"></i> Play simulation · 17s</span></button>
+        </div>
+        <p id="replay-status" role="status" hidden>Playback couldn’t start here. Open the MP4 or WebM below.</p>
+        <div class="replay-links">
+          <span>Open video</span>
+          <a href="theatr-replay.mp4?v=2" aria-label="Open the replay as an MP4 video">MP4</a>
+          <a href="theatr-replay.webm" aria-label="Open the replay as a WebM video">WebM</a>
         </div>
         <figcaption id="replay-description">Accelerated replay of the first investigation. The white arrow follows the vehicle’s estimated track as it maps the circled area and returns for two inspection passes. Yellow shows travel on the surface and blue shows travel underwater.</figcaption>
       </figure>

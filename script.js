@@ -31,17 +31,31 @@ document.getElementById('year').textContent = Math.max(2026, new Date().getFullY
 
 const video = document.getElementById('mission-replay')
 const start = document.querySelector('.start-replay')
-if (video && start && video.canPlayType('video/mp4')) {
+if (video && start) {
+  const statusMessage = document.getElementById('replay-status')
   const showControls = () => {
     video.controls = true
     start.hidden = true
   }
-  video.controls = false
-  start.hidden = false
-  video.addEventListener('play', showControls, { once: true })
-  start.addEventListener('click', () => {
+  const playbackFailed = () => {
     showControls()
-    video.focus({ preventScroll: true })
-    video.play().catch(showControls)
+    if (statusMessage) statusMessage.hidden = false
+  }
+
+  // Keep native controls available with scripts disabled or on a failed load.
+  video.addEventListener('error', playbackFailed)
+  video.addEventListener('playing', () => {
+    showControls()
+    if (statusMessage) statusMessage.hidden = true
   })
+  if (!video.error && (video.canPlayType('video/mp4') || video.canPlayType('video/webm'))) {
+    video.controls = false
+    start.hidden = false
+    start.addEventListener('click', () => {
+      showControls()
+      const playback = video.play()
+      if (playback) playback.catch(playbackFailed)
+      video.focus({ preventScroll: true })
+    })
+  }
 }
