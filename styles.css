@@ -336,3 +336,14 @@ footer { background: #050e18; font-size: .7875rem; line-height: 1.55; }
 .replay-links a { padding: 12px 4px; font-weight: 600; }
 .replay-links + figcaption { margin-top: 0; }
 #replay-status { margin-top: 12px; font-size: .94rem; color: var(--ink); }
+
+/* Names and acronyms */
+.acronym-list { border: 1px solid var(--line); background: var(--base); }
+.acronym-list div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 24px; padding: 20px 26px; }
+.acronym-list div + div { border-top: 1px solid var(--line); }
+.acronym-list dt { font: 600 1rem/1.65 var(--mono); color: var(--sky); letter-spacing: .06em; }
+.acronym-list strong, .acronym-list span { display: block; }
+.acronym-list span { margin-top: 3px; color: var(--muted); font-size: .94rem; }
+@media (max-width: 680px) {
+  .acronym-list div { grid-template-columns: 1fr; gap: 4px; padding: 18px 20px; }
+}
