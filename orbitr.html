@@ -1,82 +1,123 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="ORBITR brings the Cognitive Vehicles ecosystem to Group 1/2 fixed-wing aircraft: low-cost autonomy for attritable aircraft collecting RF/EW and video, each one configured for the mission and flown in simulation before it is built.">
-<meta name="theme-color" content="#06131f">
-<link rel="icon" type="image/webp" href="cognitive-vehicles-mark.webp">
-<meta property="og:type" content="website">
-<meta property="og:title" content="ORBITR | Cognitive Vehicles">
-<meta property="og:description" content="Low-cost autonomy for attritable aircraft. The mission defines the aircraft.">
-<meta property="og:image" content="orbitr-ov1.webp">
-<meta property="og:url" content="https://simplr-auv.com/orbitr.html">
-<title>ORBITR | Cognitive Vehicles</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ORBITR | Fixed-Wing Aircraft Concept | Cognitive Vehicles</title>
+  <meta name="description" content="ORBITR is a proposed small fixed-wing aircraft program. Explore its first simulation goal and how it would use the Cognitive Vehicles autonomy ecosystem.">
+  <meta name="theme-color" content="#06131f">
+  <link rel="canonical" href="https://www.simplr-auv.com/orbitr.html">
+  <link rel="icon" type="image/webp" href="cognitive-vehicles-mark.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cognitive Vehicles">
+  <meta property="og:title" content="ORBITR | Fixed-Wing Aircraft Concept | Cognitive Vehicles">
+  <meta property="og:description" content="ORBITR is a proposed small fixed-wing aircraft program. Explore its first simulation goal and how it would use the Cognitive Vehicles autonomy ecosystem.">
+  <meta property="og:url" content="https://www.simplr-auv.com/orbitr.html">
+  <meta property="og:image" content="https://www.simplr-auv.com/orbitr-ov1.webp">
+  <meta property="og:image:alt" content="ORBITR concept diagram for a fictitious joint mission">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261225">
+  <script src="script.js?v=20261225" defer></script>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 <header class="site-header">
-  <a class="brand" href="index.html" aria-label="Cognitive Vehicles LLC home"><img src="cognitive-vehicles-logo.webp" alt="Cognitive Vehicles LLC"></a>
-  <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
-  <nav class="nav"><a href="index.html">Home</a><a href="ecosystem.html">Ecosystem</a><a href="simplr-auv.html">SIMPLR-AUV</a><a href="orbitr.html" aria-current="page">ORBITR</a><a href="index.html#company">Company</a><a class="nav-cta" href="index.html#contact">Contact</a></nav>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Cognitive Vehicles LLC home">
+      <img src="cognitive-vehicles-logo.webp" alt="Cognitive Vehicles LLC" width="648" height="388">
+    </a>
+    <button hidden class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="ecosystem.html">Ecosystem</a>
+      <a href="simplr-auv.html">SIMPLR-AUV</a>
+      <a href="orbitr.html" aria-current="page">ORBITR</a>
+      <a href="index.html#company">Company</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </div>
 </header>
-
 <main id="top">
-<section class="hero">
-  <div class="hero-grid"></div><div class="hero-glow"></div>
-  <div class="hero-copy">
-    <p class="eyebrow">PLATFORM · IN DEVELOPMENT</p>
-    <h1>ORBITR</h1>
-    <h2 class="hero-kicker">Low-cost autonomy, airborne.</h2>
-    <p class="hero-lede"><b>Onboard Reasoning for Battlespace Intelligence, Targeting and Reconnaissance.</b> ORBITR brings the Cognitive Vehicles ecosystem to Group 1/2 fixed-wing aircraft collecting RF/EW and video. The mission defines the aircraft: it is configured from a catalog of parts, flown in simulation before it is built, and assembled from a kit by the unit that flies it.</p>
-    <div class="hero-actions"><a class="button primary" href="#thread">How it works</a><a class="button ghost" href="index.html#contact">Contact</a></div>
-  </div>
-  <div class="hero-visual"><div class="figure-frame"><img src="orbitr-ov1.webp" fetchpriority="high" alt="ORBITR OV-1: one order, a fixed-wing aircraft orbiting a suspected site for RF/EW and video while SIMPLR-AUV listens and inspects below, reports fused into one intelligence report"></div></div>
-</section>
-
-<section class="principles" aria-label="ORBITR principles">
-  <article><strong>Low-Cost Autonomy</strong><span>The brain costs about as little as the airframe it flies</span></article>
-  <article><strong>Attritable</strong><span>Built from a validated recipe; losing one costs a reorder</span></article>
-  <article><strong>Mission-Defined</strong><span>The order sets the payload, the payload sets the aircraft</span></article>
-  <article><strong>Receive-Only</strong><span>RF/EW collection that radiates nothing</span></article>
-  <article><strong>Same Ecosystem</strong><span>Tasked, planned and flown like SIMPLR-AUV</span></article>
-</section>
-
-<section class="section mission-system" id="thread">
-  <div class="section-intro"><p class="eyebrow">THE MISSION DEFINES THE AIRCRAFT</p><h2>From order to aircraft.</h2><p>Today an unmanned aircraft is bought first and fitted to missions afterward. ORBITR turns that around. Only a design that passes its mission in simulation is released to the unit to build.</p><p><a class="text-link" href="ecosystem.html#digital-build">Built digitally, then for real →</a></p></div>
-  <div class="mission-flow">
-    <div><b>01</b><strong>Order</strong><span>The commander says what, where and by when</span></div><i>→</i>
-    <div><b>02</b><strong>Configure</strong><span>Payload, airframe, motor and battery from the catalog</span></div><i>→</i>
-    <div><b>03</b><strong>Fly it digitally</strong><span>The real flight software flies the mission first</span></div><i>→</i>
-    <div><b>04</b><strong>Release</strong><span>A validated bill of materials and configuration</span></div><i>→</i>
-    <div><b>05</b><strong>Build</strong><span>The unit assembles and checks it out</span></div><i>→</i>
-    <div><b>06</b><strong>Learn</strong><span>Flight data improves the next design</span></div>
+<section class="hero air">
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow">Fixed-wing aircraft · Concept stage</p>
+      <h1>ORBITR</h1>
+      <p class="lead">ORBITR would bring the Cognitive Vehicles autonomy software to low-cost, attritable aircraft. The first goal is a complete simulated flight, from an approved mission order through review of the results.</p>
+      <p>Onboard Reasoning for Battlespace Intelligence, Targeting and Reconnaissance</p>
+      <div class="actions"><a class="button primary" href="#thread">Explore the concept</a><a class="button" href="#contact">Contact us</a></div>
+    </div>
+    <figure class="diagram">
+      <a href="orbitr-ov1.webp"><img src="orbitr-ov1.webp" width="2000" height="1125" fetchpriority="high" alt="Open a concept diagram of an aircraft and an underwater vehicle in a fictitious reconnaissance scenario"></a>
+      <figcaption>Concept illustration · Proposed joint air and maritime mission</figcaption>
+    </figure>
   </div>
 </section>
-
-<section class="section technology" id="mission">
-  <div class="section-intro"><p class="eyebrow">THE FIRST MISSION</p><h2>RF/EW and video, from the air.</h2><p>The first ORBITR aircraft carries the same RF and video capability SIMPLR-AUV runs today, lifted to altitude where an antenna sees much farther.</p></div>
-  <div class="tech-grid">
-    <article><span>RF/EW</span><h3>Receive-Only Collection</h3><p>Detects, identifies and geolocates emitters and maps the networks they form, transmitting nothing.</p></article>
-    <article><span>VIDEO</span><h3>RF Cue, Video Proof</h3><p>An RF detection becomes a reason to look: the aircraft orbits the emitter and points its camera at it, joining what it heard with what it saw.</p></article>
-    <article><span>EDGE</span><h3>Decided on Board</h3><p>Each aircraft collects everything and sends only what the plan allows: a short clip and a catalog of emitters, not a raw video stream. Links stay light and the aircraft stays quiet.</p></article>
+<section class="section tint" id="thread">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Digital engineering</p>
+      <h2>Design an aircraft around the mission.</h2>
+    </div>
+    <div class="story">
+      <p>The proposed workflow starts with an objective and payload. COMPILR would select a candidate airframe, propulsion and battery configuration from a parts catalog. THEATR would let the team rehearse the mission with that configuration.</p>
+      <p>A design review would determine whether to proceed to a physical build and flight testing. The aircraft and autopilot are still in program definition.</p>
+      <a class="text-link" href="ecosystem.html#digital-build">Explore digital manufacturing</a>
+    </div>
   </div>
 </section>
-
-<section class="section platform" id="team">
-  <div class="section-intro"><p class="eyebrow">IN ITS ULTIMATE EXPRESSION</p><h2>A team composed for the mission.</h2><p>The end state is not one aircraft but a team built for each mission: aircraft and undersea vehicles, each configured and validated for its role, working together under one MAESTRO order and bringing back one fused picture.</p></div>
-  <div class="figure-frame wide-figure"><img src="orbitr-swarm.webp" loading="lazy" alt="A composed team under one MAESTRO order: three ORBITR aircraft for RF survey, video and relay, and two SIMPLR-AUVs that listen and inspect"></div>
+<section class="section" id="mission">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Proposed demonstration</p>
+      <h2>Radio observations and video from the air.</h2>
+      <p>The first ORBITR scenario would test how well a small fixed-wing aircraft could connect a radio observation with visual evidence and report what it finds.</p>
+    </div>
+    <div class="features">
+      <article><span class="label">Collection</span><h3>Passive RF</h3><p>A receive-only payload would record radio activity during the survey.</p></article>
+      <article><span class="label">Inspection</span><h3>Video</h3><p>A camera would provide a second source of evidence for observations that merit review.</p></article>
+      <article><span class="label">Onboard autonomy</span><h3>Mission decisions</h3><p>GIZMO would select observations for follow-up under the operator’s rules and record the reasons for review.</p></article>
+    </div>
+  </div>
 </section>
-
-<section class="status-band"><div><p class="eyebrow">STATUS</p><h2>In concept and program definition.</h2></div><p>ORBITR builds on an ecosystem that already runs end to end in simulation with SIMPLR-AUV. The ORBITR aircraft and its autopilot are in concept and program definition; the first program goal is ORBITR end to end in simulation. Program briefings are available to U.S. persons on request.</p></section>
-
-<section class="cta" id="contact"><p class="eyebrow">ONE ECOSYSTEM · EVERY DOMAIN</p><h2>Build the next mission capability.</h2><p>For research, integration, teaming, and program inquiries, contact Cognitive Vehicles LLC.</p><a class="button primary" href="mailto:wayne@simplr-auv.com">wayne@simplr-auv.com</a><p class="note" style="margin:26px auto 0;max-width:520px;text-align:left">Wayne Folsom · Founder &amp; CEO<br>wayne@simplr-auv.com · (949) 326-4252</p></section>
+<section class="section tint" id="team">
+  <div class="wrap split">
+    <div class="story">
+      <p class="eyebrow">Longer-term concept</p>
+      <h2>A shared mission across air and sea.</h2>
+      <p>In a future demonstration, MAESTRO could assign complementary roles to aircraft and underwater vehicles. An analyst could then compare observations from both perspectives.</p>
+      <p>Our December 2026 demonstration used SIMPLR-AUV in simulation. Airborne and joint operations remain future goals.</p>
+      <a class="text-link" href="simplr-auv.html#demonstration">Watch the undersea simulation</a>
+    </div>
+    <figure class="diagram">
+      <a href="orbitr-swarm.webp"><img src="orbitr-swarm.webp" width="2000" height="1125" loading="lazy" alt="Open the full concept illustration of three proposed aircraft and two underwater vehicles"></a>
+      <figcaption>Fictitious scenario · Multiple vehicles coordinated by MAESTRO</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Contact Cognitive Vehicles</p>
+      <h2>Request a technical briefing.</h2>
+      <p>Contact us about research, integration, teaming or a program briefing.</p>
+    </div>
+    <address>
+      <strong>Wayne Folsom</strong> <span>Founder &amp; CEO</span>
+      <a class="email" href="mailto:wayne@simplr-auv.com">wayne@simplr-auv.com</a>
+      <a href="tel:+19493264252">(949) 326-4252</a>
+    </address>
+  </div>
+</section>
 </main>
-
-<footer style="align-items:center"><div><strong>Cognitive Vehicles LLC</strong><span>San Clemente, California</span></div><div style="max-width:440px;font-size:.72rem;color:#c1d0d6;line-height:1.4">Technical data for SIMPLR-AUV and ORBITR is export-controlled under the ITAR (22 CFR 120-130) and is released only to U.S. persons. Briefings available on request.</div><div>© <span id="year"></span> Cognitive Vehicles LLC. All rights reserved.</div></footer>
-<script src="script.js"></script>
+<footer>
+  <div class="wrap foot">
+    <div><strong>Cognitive Vehicles LLC</strong><br>San Clemente, California</div>
+    <div>Technical data for SIMPLR-AUV and ORBITR is export-controlled under the ITAR (22 CFR 120-130) and is released only to U.S. persons. Briefings available on request.</div>
+    <div>© <span id="year">2026</span> Cognitive Vehicles LLC. <br>All rights reserved.</div>
+  </div>
+</footer>
 </body>
 </html>
