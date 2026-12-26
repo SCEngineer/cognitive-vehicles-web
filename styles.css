@@ -167,7 +167,7 @@ figcaption, .qualification { margin-top: 16px; font-size: .875rem; line-height: 
 .demo { gap: clamp(42px, 5vw, 82px); align-items: start; }
 .demo h3 { font-size: clamp(1.55rem, 2vw, 2rem); }
 .replay video { aspect-ratio: 10 / 9; background: #071521; width: 100%; border: 1px solid #295162; }
-.stats { display: grid; grid-template-columns: 1fr 1fr 1fr; margin-block: 45px 22px; border-block: 1px solid var(--line); }
+.stats { display: grid; grid-template-columns: 1fr 1fr; margin-block: 45px 22px; border-block: 1px solid var(--line); }
 .stats div { display: flex; flex-direction: column-reverse; align-items: center; justify-content: end; gap: 10px; text-align: center; padding: 28px 12px; }
 .stats div + div { border-left: 1px solid var(--line); }
 .stats dd { font-weight: 700; font-size: clamp(2rem, 3.3vw, 3.65rem); line-height: 1.05; letter-spacing: -.045em; }
